@@ -1,0 +1,11 @@
+<dialog class="modal" id="lead-modal" aria-labelledby="lead-modal-title">
+  <div class="modal__inner">
+    <button type="button" class="modal__close" data-modal-close aria-label="Закрити"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="modal__head">
+      <span class="eyebrow">Автошкола «Магістраль»</span>
+      <h2 id="lead-modal-title" data-modal-title>Запис на навчання</h2>
+      <p data-modal-sub>Залиште контакти — менеджер передзвонить, відповість на запитання та підбере групу й філію.</p>
+    </div>
+    {{> lead-form id=modal cls= button="Надіслати заявку"}}
+  </div>
+</dialog>

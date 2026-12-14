@@ -1,0 +1,47 @@
+<div data-form-wrap>
+  <form class="form {{@cls}}" data-lead-form="{{@id}}" novalidate>
+    <div class="form-row">
+      <div class="field">
+        <label for="{{@id}}-name">Ваше імʼя</label>
+        <input class="input" id="{{@id}}-name" name="name" type="text" autocomplete="given-name" placeholder="Наприклад, Олена" data-validate="name" required>
+        <span class="field-error">Вкажіть, будь ласка, імʼя</span>
+      </div>
+      <div class="field">
+        <label for="{{@id}}-phone">Телефон</label>
+        <input class="input" id="{{@id}}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+38 (0__) ___-__-__" data-validate="phone" required>
+        <span class="field-error">Перевірте номер: 10 цифр після +38</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="{{@id}}-course">Що вас цікавить</label>
+        <select class="select" id="{{@id}}-course" name="course">
+          <option value="Категорія B">Категорія B — легкові</option>
+          <option value="Категорія C">Категорія C — вантажні</option>
+          <option value="Перепідготовка B→C">Перепідготовка з B на C</option>
+          <option value="Індивідуальні уроки">Індивідуальні уроки водіння</option>
+          <option value="Ще не визначився">Ще не визначився(-лась)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="{{@id}}-branch">Зручна філія</label>
+        <select class="select" id="{{@id}}-branch" name="branch">
+          <option value="Будь-яка">Будь-яка / підкажіть</option>
+          <option value="Опільського, 8">вул. Опільського, 8</option>
+          <option value="Варшавська, 193">вул. Варшавська, 193</option>
+          <option value="Червоної Калини, 62А">Сихів, пр. Червоної Калини, 62А</option>
+        </select>
+      </div>
+    </div>
+    <input type="hidden" name="group" value="">
+    <button type="submit" class="btn btn--accent btn--lg btn--block">{{@button}} <svg class="arrow"><use href="#i-arrow"/></svg></button>
+    <p class="form-error notice notice--warm" role="alert" hidden><svg class="icon"><use href="#i-info"/></svg><span>Не вдалося надіслати заявку. Будь ласка, зателефонуйте нам: <a href="tel:+380676250852"><b>+38 (067) 625-08-52</b></a></span></p>
+    <p class="form-note">Натискаючи кнопку, ви погоджуєтеся на обробку персональних даних для звʼязку з вами. Без спаму — лише дзвінок менеджера.</p>
+  </form>
+  <div class="form-success" role="status" aria-live="polite">
+    <div class="form-success__icon"><svg class="icon"><use href="#i-check"/></svg></div>
+    <h3>Дякуємо! Заявку отримано</h3>
+    <p>Менеджер автошколи зателефонує вам найближчим часом у робочі години, підбере групу, філію та зручний час.</p>
+    <p class="small">Хочете швидше? Телефонуйте: <a class="link" href="tel:+380676250852">+38 (067) 625-08-52</a></p>
+  </div>
+</div>

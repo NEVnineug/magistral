@@ -1,0 +1,86 @@
+<!--meta
+{
+  "title": "Розклад груп автошколи «Магістраль» у Львові — найближчі старти",
+  "description": "Розклад груп автошколи «Магістраль»: ранкові, денні, вечірні групи та групи вихідного дня у трьох філіях Львова. Оберіть дату старту та запишіться онлайн.",
+  "path": "/rozklad/",
+  "nav": "rozklad"
+}
+-->
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Хлібні крихти"><ol><li><a href="../">Головна</a></li><li aria-current="page">Розклад</li></ol></nav>
+    <h1 id="page-title">Розклад груп</h1>
+    <p>Оберіть зручний формат і філію — і забронюйте місце в найближчій групі. Менеджер підтвердить дату та відповість на запитання.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="groups-title">
+  <div class="container">
+    <h2 id="groups-title" class="sr-only">Найближчі групи</h2>
+    <form class="filters reveal" data-schedule-filters aria-label="Фільтр розкладу" onsubmit="return false">
+      <fieldset class="choice-group">
+        <legend>Формат</legend>
+        <label class="choice"><input type="radio" name="f-format" value="all" checked><span>Усі</span></label>
+        <label class="choice"><input type="radio" name="f-format" value="morning"><span>Ранкова</span></label>
+        <label class="choice"><input type="radio" name="f-format" value="day"><span>Денна</span></label>
+        <label class="choice"><input type="radio" name="f-format" value="evening"><span>Вечірня</span></label>
+        <label class="choice"><input type="radio" name="f-format" value="weekend"><span>Вихідного дня</span></label>
+      </fieldset>
+      <fieldset class="choice-group">
+        <legend>Філія</legend>
+        <label class="choice"><input type="radio" name="f-branch" value="all" checked><span>Усі</span></label>
+        <label class="choice"><input type="radio" name="f-branch" value="opilskoho"><span>Опільського, 8</span></label>
+        <label class="choice"><input type="radio" name="f-branch" value="varshavska"><span>Варшавська, 193</span></label>
+        <label class="choice"><input type="radio" name="f-branch" value="sykhiv"><span>Сихів</span></label>
+      </fieldset>
+    </form>
+    <div class="schedule" data-schedule aria-live="polite">
+      <noscript><p>Розклад груп уточнюйте за телефоном +38 (067) 625-08-52.</p></noscript>
+    </div>
+    <div class="notice reveal" style="margin-top:20px"><svg class="icon"><use href="#i-info"/></svg><span>Розклад регулярно оновлюється. Точну дату старту та наявність місць підтвердить менеджер після заявки.</span></div>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="formats-title">
+  <div class="container">
+    <div class="section-head section-head--split reveal">
+      <div style="display:grid;gap:18px">
+        <span class="eyebrow">Формати</span>
+        <h2 id="formats-title">Чотири формати — під будь-який графік</h2>
+      </div>
+      <p>Теоретичні заняття проходять вранці, вдень, ввечері або на вихідних. Практику з інструктором плануєте окремо — у зручний для вас час.</p>
+    </div>
+    <div class="formats reveal">
+      <div class="format">
+        <span class="format__name">Ранкова</span>
+        <span class="format__time">07:30–09:00</span>
+        <p>Пн–Чт, до початку робочого дня</p>
+        <div class="format__bar" aria-hidden="true"><i style="left:3.6%;width:10.7%"></i></div>
+      </div>
+      <div class="format">
+        <span class="format__name">Денна</span>
+        <span class="format__time">12:00–14:00</span>
+        <p>Будні, посеред дня</p>
+        <div class="format__bar" aria-hidden="true"><i style="left:35.7%;width:14.3%"></i></div>
+      </div>
+      <div class="format">
+        <span class="format__name">Вечірня</span>
+        <span class="format__time">18:00–20:00</span>
+        <p>Пн–Чт, після роботи</p>
+        <div class="format__bar" aria-hidden="true"><i style="left:78.6%;width:14.3%"></i></div>
+      </div>
+      <div class="format">
+        <span class="format__name">Вихідного дня</span>
+        <span class="format__time">09:00–12:00</span>
+        <p>Субота та неділя</p>
+        <div class="format__bar" aria-hidden="true"><i style="left:14.3%;width:21.4%"></i></div>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+      <button type="button" class="btn btn--accent btn--lg" data-lead data-title="Підібрати групу">Підібрати групу <svg class="arrow"><use href="#i-arrow"/></svg></button>
+      <span class="small muted">Не знайшли зручну дату? Повідомимо про старт нової групи.</span>
+    </div>
+  </div>
+</section>
+
+{{> cta}}

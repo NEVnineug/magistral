@@ -1,0 +1,43 @@
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="{{base}}" aria-label="Автошкола «Магістраль» — на головну">
+      {{> logo-mark}}
+      <span class="logo__text"><b>Магістраль</b><small>автошкола · Львів</small></span>
+    </a>
+    <nav class="nav" aria-label="Основна навігація">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="{{base}}kursy/"{{current:kursy}}>Курси</a></li>
+        <li><a class="nav__link" href="{{base}}tsini/"{{current:tsini}}>Ціни</a></li>
+        <li><a class="nav__link" href="{{base}}rozklad/"{{current:rozklad}}>Розклад</a></li>
+        <li><a class="nav__link" href="{{base}}kontakti/"{{current:kontakti}}>Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+380676250852">
+        <strong>+38 (067) 625-08-52</strong>
+        <span>Пн–Чт 7:30–20:00</span>
+      </a>
+      <button type="button" class="btn btn--accent btn--sm" data-lead data-title="Безкоштовне пробне заняття">Пробне заняття</button>
+      <a class="header-call" href="tel:+380676250852" aria-label="Зателефонувати: +38 (067) 625-08-52"><svg class="icon"><use href="#i-phone"/></svg></a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Відкрити меню"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Мобільна навігація">
+    <ul class="mobile-menu__list">
+      <li><a href="{{base}}"{{current:home}}>Головна <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="{{base}}kursy/"{{current:kursy}}>Курси <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="{{base}}tsini/"{{current:tsini}}>Ціни <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="{{base}}rozklad/"{{current:rozklad}}>Розклад <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+      <li><a href="{{base}}kontakti/"{{current:kontakti}}>Контакти <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    </ul>
+  </nav>
+  <button type="button" class="btn btn--accent btn--lg btn--block" data-lead data-title="Безкоштовне пробне заняття">Записатися на пробне заняття</button>
+  <div class="mobile-menu__contacts">
+    <a href="tel:+380676250852">+38 (067) 625-08-52</a>
+    <a href="tel:+380675354644">+38 (067) 535-46-44 · Київстар</a>
+    <a href="tel:+380503093323">+38 (050) 309-33-23 · Vodafone</a>
+    <span class="muted small">Пн–Чт 7:30–20:00 · Пт 9:00–18:00 · Сб 9:30–13:00</span>
+  </div>
+</div>

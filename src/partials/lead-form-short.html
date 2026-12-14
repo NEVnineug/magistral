@@ -1,0 +1,25 @@
+<div data-form-wrap>
+  <form class="form" data-lead-form="{{@id}}" novalidate>
+    <div class="form-row">
+      <div class="field">
+        <label class="sr-only" for="{{@id}}-name">Ваше імʼя</label>
+        <input class="input" id="{{@id}}-name" name="name" type="text" autocomplete="given-name" placeholder="Ваше імʼя" data-validate="name" required>
+        <span class="field-error">Вкажіть імʼя</span>
+      </div>
+      <div class="field">
+        <label class="sr-only" for="{{@id}}-phone">Телефон</label>
+        <input class="input" id="{{@id}}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Телефон" data-validate="phone" required>
+        <span class="field-error">Перевірте номер</span>
+      </div>
+    </div>
+    <input type="hidden" name="course" value="{{@course}}">
+    <button type="submit" class="btn btn--accent btn--block">{{@button}} <svg class="arrow"><use href="#i-arrow"/></svg></button>
+    <p class="form-error notice notice--warm" role="alert" hidden><svg class="icon"><use href="#i-info"/></svg><span>Не вдалося надіслати. Зателефонуйте: <a href="tel:+380676250852"><b>+38 (067) 625-08-52</b></a></span></p>
+    <p class="form-note">Передзвонимо, підберемо групу й філію. Натискаючи кнопку, ви погоджуєтеся на обробку персональних даних.</p>
+  </form>
+  <div class="form-success" role="status" aria-live="polite">
+    <div class="form-success__icon"><svg class="icon"><use href="#i-check"/></svg></div>
+    <h3>Дякуємо! Заявку отримано</h3>
+    <p>Менеджер зателефонує найближчим часом у робочі години та забронює місце в групі.</p>
+  </div>
+</div>
