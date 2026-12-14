@@ -42,13 +42,16 @@ def build():
         path = meta["path"]
         out = ROOT / (path.strip("/") or ".") / "index.html" if path.endswith("/") else ROOT / path.lstrip("/")
         depth = len([p for p in path.strip("/").split("/") if p]) if path.endswith("/") else 0
-        base = "/" if meta.get("absolute") else ("../" * depth if depth else "./")
+        base = "" if meta.get("absolute") else ("../" * depth if depth else "./")
 
         jsonld = ""
         if meta.get("jsonld"):
             jsonld = '<script type="application/ld+json">' + json.dumps(meta["jsonld"], ensure_ascii=False) + "</script>"
 
         html = layout.replace("{{content}}", content).replace("{{jsonld}}", jsonld)
+        if meta.get("absolute"):
+            # 404 віддається з будь-якої адреси: база рахується від кореня сайту (і від /magistral/ на GitHub Pages)
+            html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>document.write(\'<base href="\' + (location.pathname.indexOf("/magistral/") === 0 ? "/magistral/" : "/") + \'">\')</script>', 1)
         html = render_partials(html)
         html = html.replace("{{title}}", meta["title"]).replace("{{description}}", meta["description"])
         html = html.replace("{{path}}", path).replace("{{base}}", base)
